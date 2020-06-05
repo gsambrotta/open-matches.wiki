@@ -8,4 +8,4 @@ If you just want to start contributing or want a quick overview of what this pro
 Otherwise feel free to navigate the menu here in the wiki and find what you are looking for.
 
 What if i don't find it? 
-Feel free to open an[issue](https://github.com/gsambrotta/open-matches/issues).
+Feel free to open an [issue](https://github.com/gsambrotta/open-matches/issues).
